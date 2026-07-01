@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SwiftParcel demonstration tracking page">
+  <title>Track & Trace | DHL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="topbar shell">
+      <a class="brand dhl-brand" href="#" aria-label="DHL home">
+        <img src="dhl-logo.svg" alt="DHL" width="144" height="20">
+      </a>
+      <div class="top-actions"><span>⌕ &nbsp;Search</span><span>◎ &nbsp;Australia</span></div>
+    </div>
+    <nav class="nav shell" aria-label="Main navigation">
+      <a href="#tracking">Track</a><a href="#">Ship⌄</a><a href="#">Logistics Services⌄</a>
+      <a href="#help">Customer Service</a><a class="portal" href="#">Customer Portal Logins⌄</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <img src="woman-signs-for-package-0002.jpeg" alt="Courier delivering a parcel to a customer">
+      <div class="home-hero-shade"></div>
+      <div class="home-hero-copy shell">
+        <p class="eyebrow">Excellence. Simply delivered.</p>
+        <h1>Ship, track and grow<br>with confidence.</h1>
+        <p>From your front door to destinations worldwide.</p>
+        <a href="#tracking" class="hero-button">Track a shipment</a>
+      </div>
+    </section>
+
+    <section class="tracking-strip" id="tracking">
+      <div class="track-shell shell">
+        <div class="track-heading"><p class="eyebrow">Track & trace</p><h2>Where is my shipment?</h2></div>
+        <div>
+          <form class="tracking-form" id="trackingForm">
+            <label class="sr-only" for="trackingNumber">Tracking number</label>
+            <input id="trackingNumber" autocomplete="off" placeholder="Enter your tracking number" required>
+            <button type="submit">Track</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="results shell" id="results" hidden aria-live="polite">
+      <div class="tracking-result-panel">
+        <div class="result-meta">
+          <div><small>Customer confirmation number</small><strong id="reference"></strong></div>
+          <div><small>Destination</small><strong>AUSTRALIA</strong></div>
+        </div>
+
+        <div class="primary-status">
+          <span class="parcel-icon">◆</span>
+          <div><small>Status</small><h2>IN TRANSIT</h2><p>Expected delivery: 28 July 2026</p></div>
+        </div>
+
+        <section class="shipment-details">
+          <h3>More shipment details</h3>
+          <dl>
+            <div><dt>Shipper</dt><dd>MICHAEL CALCE</dd></div>
+            <div><dt>Shipper email</dt><dd>michaelcalce15@outlook.com</dd></div>
+            <div><dt>Current location</dt><dd>United States</dd></div>
+            <div><dt>Receiver</dt><dd>Patrick Gerald Walker</dd></div>
+            <div><dt>Receiver email</dt><dd>phantomfitnesspt@gmail.com</dd></div>
+            <div><dt>Destination address</dt><dd>11 Gallagher Close, Queanbeyan West, New South Wales 2620, Australia</dd></div>
+            <div><dt>Weight</dt><dd>12.5 kg</dd></div>
+            <div><dt>Contents</dt><dd>Consignment box</dd></div>
+          </dl>
+        </section>
+
+        <section class="event-history">
+          <h3>Shipment history</h3>
+          <div class="event current"><span></span><div><small>Tuesday, July 28, 2026</small><strong>EXPECTED DELIVERY</strong><p>Australia</p></div></div>
+          <div class="event"><span></span><div><small>Wednesday, July 1, 2026</small><strong>SHIPMENT SENT — IN TRANSIT</strong><p>United States</p></div></div>
+          <div class="event future"><span></span><div><small>Thursday, July 30, 2026</small><strong>EXPECTED ARRIVAL</strong><p>Australia</p></div></div>
+        </section>
+
+      </div>
+    </section>
+
+    <section class="services shell">
+      <div class="section-heading"><p class="eyebrow">Logistics for every journey</p><h2>What can we help you with?</h2></div>
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="woman-packs-packages-0001.jpeg" alt="Business owner preparing parcels">
+          <div><span>For business</span><h3>Send a shipment</h3><p>Flexible delivery options designed around businesses of every size.</p><a href="#tracking">Start shipping <b>→</b></a></div>
+        </article>
+        <article class="service-card">
+          <img src="employees-working-in-warehouse-0005.jpeg" alt="Employees working inside a logistics warehouse">
+          <div><span>Supply chain</span><h3>Logistics solutions</h3><p>Connected warehousing and transport that keep global trade moving.</p><a href="#help">Explore solutions <b>→</b></a></div>
+        </article>
+      </div>
+      <aside class="support-strip">
+        <img src="glo-core-person-holding-paperwork.jpeg" alt="">
+        <div><p class="eyebrow">Need a hand?</p><h3>Shipping support, without the runaround.</h3></div>
+        <a href="#help">Visit customer service <b>→</b></a>
+      </aside>
+    </section>
+
+    <section class="faq shell" id="help">
+      <p class="eyebrow">Here to help</p><h2>Frequently asked questions</h2>
+      <details><summary>Where can I find my tracking number?</summary><p>Your shipment reference is usually included in the dispatch confirmation message.</p></details>
+      <details><summary>When will my tracking information appear?</summary><p>Tracking events typically appear after the parcel receives its first carrier scan.</p></details>
+      <details><summary>Why can delivery and arrival dates differ?</summary><p>Dates can reflect separate processing, handoff, or final-mile milestones.</p></details>
+    </section>
+  </main>
+
+  <footer><div class="shell footer-inner"><div class="brand footer-brand dhl-brand"><img src="dhl-logo.svg" alt="DHL" width="144" height="20"></div><p>© 2026</p></div></footer>
+
+  <div class="modal" id="loadingModal" hidden role="dialog" aria-modal="true" aria-labelledby="loadingTitle">
+    <div class="modal-card"><div class="loader"></div><h2 id="loadingTitle">Fetching tracking…</h2><p>Checking the latest shipment events</p></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
